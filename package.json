@@ -115,7 +115,7 @@
     "yaml-eslint-parser": "^2.1.0"
   },
   "dependencies": {
-    "@google/genai": "^2.30.0",
+    "@google/genai": "^3.11.1",
     "axios": "^1.22.0",
     "better-sqlite3": "^13.2.0",
     "cheerio": "^1.2.0",
